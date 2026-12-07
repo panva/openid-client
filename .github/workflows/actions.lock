@@ -5,12 +5,12 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/codeql.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
+        - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
     '.github/workflows/conformance.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'
+        - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'panva/.github@75ad63f5730195dd3e9ec22dbbf29101c99d8501'
+        - 'panva/.github@d71c8a3185bc52e7a16672506fc6d75e16e0d964'
     '.github/workflows/lock.yml':
         - 'dessant/lock-threads@89ae32b08ed1a541efecbab17912962a5e38981c'
     '.github/workflows/release.yml': []
@@ -18,7 +18,7 @@ workflows:
     '.github/workflows/test.yml':
         - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1'
+        - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         - 'denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed'
         - 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6'
@@ -41,9 +41,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1':
-        ref: 'v7.1.0'
-        commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
+    'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
     'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9':
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-89ae32b08ed1a541efecbab17912962a5e38981c'
         owner_id: 7513068
         repo_id: 113918130
-    'github/codeql-action@9b3254085494b55a0f7c4c2b3d2d52cc712ce370':
-        ref: 'v4.39.1'
-        commit: 'sha1-9b3254085494b55a0f7c4c2b3d2d52cc712ce370'
+    'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934':
+        ref: 'v4.39.5'
+        commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
     'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6':
@@ -71,9 +71,9 @@ dependencies:
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
         owner_id: 108928776
         repo_id: 512644635
-    'panva/.github@75ad63f5730195dd3e9ec22dbbf29101c99d8501':
-        ref: 'v4'
-        commit: 'sha1-75ad63f5730195dd3e9ec22dbbf29101c99d8501'
+    'panva/.github@d71c8a3185bc52e7a16672506fc6d75e16e0d964':
+        ref: 'v5'
+        commit: 'sha1-d71c8a3185bc52e7a16672506fc6d75e16e0d964'
         owner_id: 241506
         repo_id: 230402845
         uses:
