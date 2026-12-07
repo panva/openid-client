@@ -89,29 +89,29 @@
     "typecheck:types": "tsc -p test-d && tsc -p test-d/tsconfig.node.json && tsc -p test-d/tsconfig.fallback.json && tsc -p test-d/tsconfig.fallback.const.json && tsc -p test-d/tsconfig.fallback.let.json"
   },
   "dependencies": {
-    "jose": "^6.2.18",
+    "jose": "^6.3.0",
     "oauth4webapi": "^3.8.9"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
     "@koa/cors": "^5.0.0",
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.65.1",
     "@types/connect-ensure-login": "^0.1.9",
     "@types/cookie-parser": "^1.4.10",
     "@types/express": "^5.0.6",
     "@types/express-session": "^1.19.0",
     "@types/koa__cors": "^5.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/passport": "^1.0.17",
     "@types/qunit": "^2.19.14",
     "@typescript/native": "npm:typescript@^7.0.2",
     "archiver": "^8.0.0",
     "esbuild": "^0.28.2",
-    "fast-check": "^4.10.2",
+    "fast-check": "^4.11.0",
     "happy-dom": "^21.0.4",
     "http-cookie-agent": "^8.0.0",
     "ky": "^2.2.0",
-    "oidc-provider": "^9.15.1",
+    "oidc-provider": "^9.16.1",
     "patch-package": "^8.0.1",
     "prettier": "^3.10.1",
     "prettier-plugin-jsdoc": "^1.8.1",
@@ -125,6 +125,6 @@
     "typedoc-plugin-markdown": "^4.14.1",
     "typedoc-plugin-mdn-links": "^5.1.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "undici": "^8.12.4"
+    "undici": "^8.14.0"
   }
 }
